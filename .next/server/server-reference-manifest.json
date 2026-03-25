@@ -1,0 +1,55 @@
+{
+  "node": {
+    "6039f5da4a336c8cd35c06112d21d852f4924e396f": {
+      "workers": {
+        "app/signup/page": {
+          "moduleId": "(action-browser)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22C%3A%5C%5CUsers%5C%5CUSUARIO%5C%5CDesktop%5C%5CIE%5C%5Capp%5C%5Cactions%5C%5Cauth.ts%22%2C%5B%7B%22id%22%3A%226039f5da4a336c8cd35c06112d21d852f4924e396f%22%2C%22exportedName%22%3A%22signIn%22%2C%22filename%22%3A%22..%2FC%3A%5C%5CUsers%5C%5CUSUARIO%5C%5CDesktop%5C%5CIE%5C%5Capp%5C%5Cactions%5C%5Cauth.ts%22%7D%2C%7B%22id%22%3A%22603b82043826069af38777aac21e9c1925110ed180%22%2C%22exportedName%22%3A%22signUp%22%2C%22filename%22%3A%22..%2FC%3A%5C%5CUsers%5C%5CUSUARIO%5C%5CDesktop%5C%5CIE%5C%5Capp%5C%5Cactions%5C%5Cauth.ts%22%7D%5D%5D%5D&__client_imported__=true!",
+          "async": false
+        },
+        "app/login/page": {
+          "moduleId": "(action-browser)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22C%3A%5C%5CUsers%5C%5CUSUARIO%5C%5CDesktop%5C%5CIE%5C%5Capp%5C%5Cactions%5C%5Cauth.ts%22%2C%5B%7B%22id%22%3A%226039f5da4a336c8cd35c06112d21d852f4924e396f%22%2C%22exportedName%22%3A%22signIn%22%2C%22filename%22%3A%22..%2FC%3A%5C%5CUsers%5C%5CUSUARIO%5C%5CDesktop%5C%5CIE%5C%5Capp%5C%5Cactions%5C%5Cauth.ts%22%7D%2C%7B%22id%22%3A%22603b82043826069af38777aac21e9c1925110ed180%22%2C%22exportedName%22%3A%22signUp%22%2C%22filename%22%3A%22..%2FC%3A%5C%5CUsers%5C%5CUSUARIO%5C%5CDesktop%5C%5CIE%5C%5Capp%5C%5Cactions%5C%5Cauth.ts%22%7D%5D%5D%5D&__client_imported__=true!",
+          "async": false
+        }
+      },
+      "layer": {
+        "app/signup/page": "action-browser",
+        "app/login/page": "action-browser"
+      },
+      "filename": "../C:\\Users\\USUARIO\\Desktop\\IE\\app\\actions\\auth.ts",
+      "exportedName": "signIn"
+    },
+    "603b82043826069af38777aac21e9c1925110ed180": {
+      "workers": {
+        "app/signup/page": {
+          "moduleId": "(action-browser)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22C%3A%5C%5CUsers%5C%5CUSUARIO%5C%5CDesktop%5C%5CIE%5C%5Capp%5C%5Cactions%5C%5Cauth.ts%22%2C%5B%7B%22id%22%3A%226039f5da4a336c8cd35c06112d21d852f4924e396f%22%2C%22exportedName%22%3A%22signIn%22%2C%22filename%22%3A%22..%2FC%3A%5C%5CUsers%5C%5CUSUARIO%5C%5CDesktop%5C%5CIE%5C%5Capp%5C%5Cactions%5C%5Cauth.ts%22%7D%2C%7B%22id%22%3A%22603b82043826069af38777aac21e9c1925110ed180%22%2C%22exportedName%22%3A%22signUp%22%2C%22filename%22%3A%22..%2FC%3A%5C%5CUsers%5C%5CUSUARIO%5C%5CDesktop%5C%5CIE%5C%5Capp%5C%5Cactions%5C%5Cauth.ts%22%7D%5D%5D%5D&__client_imported__=true!",
+          "async": false
+        },
+        "app/login/page": {
+          "moduleId": "(action-browser)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22C%3A%5C%5CUsers%5C%5CUSUARIO%5C%5CDesktop%5C%5CIE%5C%5Capp%5C%5Cactions%5C%5Cauth.ts%22%2C%5B%7B%22id%22%3A%226039f5da4a336c8cd35c06112d21d852f4924e396f%22%2C%22exportedName%22%3A%22signIn%22%2C%22filename%22%3A%22..%2FC%3A%5C%5CUsers%5C%5CUSUARIO%5C%5CDesktop%5C%5CIE%5C%5Capp%5C%5Cactions%5C%5Cauth.ts%22%7D%2C%7B%22id%22%3A%22603b82043826069af38777aac21e9c1925110ed180%22%2C%22exportedName%22%3A%22signUp%22%2C%22filename%22%3A%22..%2FC%3A%5C%5CUsers%5C%5CUSUARIO%5C%5CDesktop%5C%5CIE%5C%5Capp%5C%5Cactions%5C%5Cauth.ts%22%7D%5D%5D%5D&__client_imported__=true!",
+          "async": false
+        }
+      },
+      "layer": {
+        "app/signup/page": "action-browser",
+        "app/login/page": "action-browser"
+      },
+      "filename": "../C:\\Users\\USUARIO\\Desktop\\IE\\app\\actions\\auth.ts",
+      "exportedName": "signUp"
+    },
+    "607b925f9c4544b8699c9f210042cd47852fb3cd99": {
+      "workers": {
+        "app/dashboard/page": {
+          "moduleId": "(action-browser)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22C%3A%5C%5CUsers%5C%5CUSUARIO%5C%5CDesktop%5C%5CIE%5C%5Capp%5C%5Cactions%5C%5Cpatient.ts%22%2C%5B%7B%22id%22%3A%22607b925f9c4544b8699c9f210042cd47852fb3cd99%22%2C%22exportedName%22%3A%22updatePatientProfile%22%2C%22filename%22%3A%22..%2FC%3A%5C%5CUsers%5C%5CUSUARIO%5C%5CDesktop%5C%5CIE%5C%5Capp%5C%5Cactions%5C%5Cpatient.ts%22%7D%5D%5D%5D&__client_imported__=true!",
+          "async": false
+        }
+      },
+      "layer": {
+        "app/dashboard/page": "action-browser"
+      },
+      "filename": "../C:\\Users\\USUARIO\\Desktop\\IE\\app\\actions\\patient.ts",
+      "exportedName": "updatePatientProfile"
+    }
+  },
+  "edge": {},
+  "encryptionKey": "THUZV4ZmAKT/i87zkYsUMrfpB48i/eXy40JvBjsCzAo="
+}
