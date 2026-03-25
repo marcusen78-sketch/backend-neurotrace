@@ -52,3 +52,17 @@ export async function signUp(
 
   redirect("/dashboard");
 }
+
+export async function signInAsDemo(): Promise<AuthActionState> {
+  const supabase = await createClient();
+  const { error } = await supabase.auth.signInWithPassword({
+    email: "ana@demo.com",
+    password: "demo1234",
+  });
+
+  if (error) {
+    return { error: error.message };
+  }
+
+  redirect("/dashboard");
+}

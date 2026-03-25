@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
+import { DemoLoginButton } from "@/components/auth/demo-login-button";
 
 export default function HomePage() {
   return (
@@ -12,6 +13,14 @@ export default function HomePage() {
         <Button asChild variant="outline">
           <Link href="/signup">Crear cuenta</Link>
         </Button>
+      </div>
+      <div className="flex w-full max-w-xs items-center gap-3">
+        <span className="h-px flex-1 bg-border" />
+        <span className="text-xs text-muted-foreground">o</span>
+        <span className="h-px flex-1 bg-border" />
+      </div>
+      <div className="w-full max-w-xs">
+        <DemoLoginButton />
       </div>
     </main>
   );
