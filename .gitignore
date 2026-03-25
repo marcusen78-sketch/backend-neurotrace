@@ -1,0 +1,14 @@
+# Dependencies
+node_modules/
+
+# Environment variables
+.env.local
+
+# Next.js build output
+.next/
+
+# Distribution
+dist/
+
+# Vercel
+.vercel/
